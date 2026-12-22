@@ -1,5 +1,7 @@
 # Microsoft Intune Skill for OpenClaw
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 Manage Microsoft Intune (Endpoint Manager) devices, policies, apps, and compliance via Microsoft Graph API.
 
 ## What is OpenClaw?
